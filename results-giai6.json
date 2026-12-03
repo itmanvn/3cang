@@ -9999,6 +9999,31 @@
           "status": "trật"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03 20:56:20",
+      "prize6_numbers": [
+        "848",
+        "703",
+        "719"
+      ],
+      "trung": 1,
+      "trat": 2,
+      "details": [
+        {
+          "number": "848",
+          "status": "trật"
+        },
+        {
+          "number": "703",
+          "status": "trúng"
+        },
+        {
+          "number": "719",
+          "status": "trật"
+        }
+      ]
     }
   ]
 }
