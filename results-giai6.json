@@ -10024,6 +10024,31 @@
           "status": "trật"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "timestamp": "2026-12-19 23:09:00",
+      "prize6_numbers": [
+        "737",
+        "586",
+        "565"
+      ],
+      "trung": 0,
+      "trat": 3,
+      "details": [
+        {
+          "number": "737",
+          "status": "trật"
+        },
+        {
+          "number": "586",
+          "status": "trật"
+        },
+        {
+          "number": "565",
+          "status": "trật"
+        }
+      ]
     }
   ]
 }
