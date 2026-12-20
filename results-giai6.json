@@ -10049,6 +10049,31 @@
           "status": "trật"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "timestamp": "2026-12-20 23:25:35",
+      "prize6_numbers": [
+        "481",
+        "784",
+        "603"
+      ],
+      "trung": 1,
+      "trat": 2,
+      "details": [
+        {
+          "number": "481",
+          "status": "trật"
+        },
+        {
+          "number": "784",
+          "status": "trúng"
+        },
+        {
+          "number": "603",
+          "status": "trật"
+        }
+      ]
     }
   ]
 }
